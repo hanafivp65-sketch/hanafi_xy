@@ -1,0 +1,93 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUHAMMAD HANAFI</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#111;
+    color:white;
+    text-align:center;
+}
+
+.card{
+    max-width:400px;
+    margin:50px auto;
+    padding:30px;
+    background:#1e1e1e;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(255,255,255,0.1);
+}
+
+.profile{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+h1{
+    margin:15px 0 5px;
+}
+
+.bio{
+    color:#ccc;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:white;
+    color:black;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.about{
+    margin-top:25px;
+    color:#ddd;
+    line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<img src="profile.jpg" class="profile" alt="Profile Photo">
+
+<h1>MUHAMMAD HANAFI</h1>
+
+<p class="bio">🎬 Reel Creator | 👔 Fashion Model</p>
+
+<a class="btn"
+href="https://instagram.com/hanafi__xy"
+target="_blank">
+📷 Follow on Instagram
+</a>
+
+<div class="about">
+<h3>About Me</h3>
+<p>
+Hi, I'm Muhammad Hanafi. A passionate Reel Creator and Fashion Model.
+I enjoy creating engaging content, exploring new trends, and connecting
+with people through social media.
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
+```
+
+`
